@@ -33,7 +33,6 @@ experience:
         metrics:
           team_size: 10
           indexed_resumes: 10000
-          transform_seconds: 20
       - id: cloud-ai-infrastructure
         text: Designed and deployed edge inference, streaming pipelines, cloud-hosted training, and model serving across AWS, Azure, and GCP.
         metrics: {}
@@ -103,10 +102,10 @@ projects:
   - id: polyp-detection-thesis
     name: Polyp Detection
     context: Bachelor's Thesis, FIB-UPC, 2023
-    tags: [computer-vision, medical-imaging, pytorch, cyclegan, spade, optuna, ray-tune]
+    tags: [computer-vision, medical-imaging, pytorch, cyclegan, stable-diffusion, lora, optuna, ray-tune]
     publishable: true
     evidence: []
-    summary: Faster R-CNN, RetinaNet, and SSD detectors on colonoscopy images, augmented with synthetic data and tuned with Optuna and Ray Tune.
+    summary: Trained and tuned Faster R-CNN on colonoscopy images; CycleGAN data generation did not yield usable augmentation. A later Stable Diffusion and LoRA follow-up has not been tested for detector improvement.
   - id: personal-portfolio
     name: polcasacubertagil.com
     tags: [astro, react, typescript, i18n, sentry, vitest, playwright, github-actions, latex]
